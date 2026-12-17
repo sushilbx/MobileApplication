@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="bottom|end"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingVertical="16dp">
+
+            <TextView
+                android:id="@+id/expression"
+                style="@style/Text.Label"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:textSize="20sp"
+                tools:text="120 − 25 =" />
+
+            <TextView
+                android:id="@+id/display"
+                style="@style/Text.Heading"
+                android:layout_width="match_parent"
+                android:layout_height="76dp"
+                android:accessibilityLiveRegion="polite"
+                android:gravity="center_vertical|end"
+                android:maxLines="1"
+                app:autoSizeMaxTextSize="60sp"
+                app:autoSizeMinTextSize="20sp"
+                app:autoSizeTextType="uniform"
+                tools:text="95" />
+        </LinearLayout>
+
+        <GridLayout
+            android:id="@+id/keypad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="15dp"
+            android:columnCount="4"
+            tools:ignore="HardcodedText">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_clear"
+                style="@style/Widget.Lab.Key.Edit"
+                android:layout_columnSpan="2"
+                android:layout_columnWeight="2"
+                android:contentDescription="@string/key_clear_label"
+                android:text="@string/key_clear" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_delete"
+                style="@style/Widget.Lab.Key.Edit"
+                android:contentDescription="@string/key_delete_label"
+                android:text="@string/key_delete" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_minus"
+                style="@style/Widget.Lab.Key.Operator"
+                android:contentDescription="@string/key_minus_label"
+                android:text="@string/key_minus" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_seven"
+                style="@style/Widget.Lab.Key"
+                android:text="7" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_eight"
+                style="@style/Widget.Lab.Key"
+                android:text="8" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_nine"
+                style="@style/Widget.Lab.Key"
+                android:text="9" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_plus"
+                style="@style/Widget.Lab.Key.Operator"
+                android:contentDescription="@string/key_plus_label"
+                android:text="@string/key_plus" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_four"
+                style="@style/Widget.Lab.Key"
+                android:text="4" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_five"
+                style="@style/Widget.Lab.Key"
+                android:text="5" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_six"
+                style="@style/Widget.Lab.Key"
+                android:text="6" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_equals"
+                style="@style/Widget.Lab.Key.Equals"
+                android:layout_rowSpan="3"
+                android:contentDescription="@string/key_equals_label"
+                android:text="@string/key_equals" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_one"
+                style="@style/Widget.Lab.Key"
+                android:text="1" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_two"
+                style="@style/Widget.Lab.Key"
+                android:text="2" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_three"
+                style="@style/Widget.Lab.Key"
+                android:text="3" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_zero"
+                style="@style/Widget.Lab.Key"
+                android:layout_columnSpan="2"
+                android:layout_columnWeight="2"
+                android:text="0" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_point"
+                style="@style/Widget.Lab.Key"
+                android:text="@string/key_point" />
+        </GridLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

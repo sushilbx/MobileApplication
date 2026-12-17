@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.mobileapplication.app.HomeFragment"
+        android:label="@string/app_name"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/helloWorldFragment"
+        android:name="com.mobileapplication.app.HelloWorldFragment"
+        android:label="@string/title_hello"
+        tools:layout="@layout/fragment_hello_world" />
+
+    <fragment
+        android:id="@+id/buttonMessageFragment"
+        android:name="com.mobileapplication.app.ButtonMessageFragment"
+        android:label="@string/title_button"
+        tools:layout="@layout/fragment_button_message" />
+
+    <fragment
+        android:id="@+id/addNumbersFragment"
+        android:name="com.mobileapplication.app.AddNumbersFragment"
+        android:label="@string/title_add"
+        tools:layout="@layout/fragment_add_numbers" />
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.mobileapplication.app.LoginFragment"
+        android:label="@string/title_login"
+        tools:layout="@layout/fragment_login" />
+
+    <fragment
+        android:id="@+id/textColorFragment"
+        android:name="com.mobileapplication.app.TextColorFragment"
+        android:label="@string/title_color"
+        tools:layout="@layout/fragment_text_color" />
+
+    <fragment
+        android:id="@+id/showImageFragment"
+        android:name="com.mobileapplication.app.ShowImageFragment"
+        android:label="@string/title_image"
+        tools:layout="@layout/fragment_show_image" />
+
+    <fragment
+        android:id="@+id/toastFragment"
+        android:name="com.mobileapplication.app.ToastFragment"
+        android:label="@string/title_toast"
+        tools:layout="@layout/fragment_toast" />
+
+    <fragment
+        android:id="@+id/studentFormFragment"
+        android:name="com.mobileapplication.app.StudentFormFragment"
+        android:label="@string/title_student"
+        tools:layout="@layout/fragment_student_form" />
+
+    <fragment
+        android:id="@+id/calculatorFragment"
+        android:name="com.mobileapplication.app.CalculatorFragment"
+        android:label="@string/title_calculator"
+        tools:layout="@layout/fragment_calculator" />
+
+    <fragment
+        android:id="@+id/itemListFragment"
+        android:name="com.mobileapplication.app.ItemListFragment"
+        android:label="@string/title_list"
+        tools:layout="@layout/fragment_item_list" />
+
+    <fragment
+        android:id="@+id/hobbiesFragment"
+        android:name="com.mobileapplication.app.HobbiesFragment"
+        android:label="@string/title_hobbies"
+        tools:layout="@layout/fragment_hobbies" />
+
+    <fragment
+        android:id="@+id/genderFragment"
+        android:name="com.mobileapplication.app.GenderFragment"
+        android:label="@string/title_gender"
+        tools:layout="@layout/fragment_gender" />
+
+    <fragment
+        android:id="@+id/pickDateFragment"
+        android:name="com.mobileapplication.app.PickDateFragment"
+        android:label="@string/title_date"
+        tools:layout="@layout/fragment_pick_date" />
+
+    <fragment
+        android:id="@+id/musicPlayerFragment"
+        android:name="com.mobileapplication.app.MusicPlayerFragment"
+        android:label="@string/title_music"
+        tools:layout="@layout/fragment_music_player" />
+
+    <fragment
+        android:id="@+id/openWebsiteFragment"
+        android:name="com.mobileapplication.app.OpenWebsiteFragment"
+        android:label="@string/title_website"
+        tools:layout="@layout/fragment_open_website" />
+</navigation>

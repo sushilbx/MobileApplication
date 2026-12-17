@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Text.Heading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/yellow"
+    android:gravity="center_vertical"
+    android:lineSpacingMultiplier="0.85"
+    android:paddingHorizontal="20dp"
+    android:text="@string/hello_world"
+    android:textSize="96sp"
+    app:autoSizeMaxTextSize="96sp"
+    app:autoSizeMinTextSize="40sp"
+    app:autoSizeTextType="uniform"
+    tools:ignore="UnusedNamespace" />

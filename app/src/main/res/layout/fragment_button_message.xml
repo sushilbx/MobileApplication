@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:ignore="UnusedNamespace">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingVertical="28dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:minHeight="180dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/empty"
+                style="@style/Text.Label"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/button_empty" />
+
+            <LinearLayout
+                android:id="@+id/message_panel"
+                style="@style/Widget.Lab.Panel"
+                android:accessibilityLiveRegion="polite"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/message"
+                    style="@style/Text.Heading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/button_clicked" />
+
+                <TextView
+                    android:id="@+id/count"
+                    style="@style/Text.Label"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/show"
+            style="@style/Widget.Lab.Button"
+            android:text="@string/show_message" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/clear"
+            style="@style/Widget.Lab.TextButton"
+            android:layout_marginTop="8dp"
+            android:text="@string/clear" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.MobileApplication" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/ink</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/blue</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOnSurfaceVariant">@color/grey_text</item>
+        <item name="colorOutline">@color/grey_outline</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:colorBackground">@color/white</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/grey_text</item>
+        <item name="android:datePickerDialogTheme">@style/ThemeOverlay.Lab.DatePicker</item>
+    </style>
+
+    <style name="Theme.MobileApplication" parent="Base.Theme.MobileApplication" />
+
+    <style name="ThemeOverlay.Lab.DatePicker" parent="android:Theme.Material.Light.Dialog">
+        <item name="android:colorAccent">@color/blue</item>
+        <item name="android:colorPrimary">@color/yellow</item>
+        <item name="android:windowMinWidthMajor">@android:dimen/dialog_min_width_major</item>
+        <item name="android:windowMinWidthMinor">@android:dimen/dialog_min_width_minor</item>
+        <item name="android:datePickerStyle">@style/Widget.Lab.DatePicker</item>
+    </style>
+
+    <style name="Widget.Lab.DatePicker" parent="android:Widget.Material.Light.DatePicker">
+        <item name="android:headerBackground">@color/ink</item>
+    </style>
+</resources>

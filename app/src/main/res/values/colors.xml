@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#17181C</color>
+    <color name="white">#FFFFFF</color>
+    <color name="yellow">#FFC928</color>
+    <color name="yellow_pale">#FFF3CC</color>
+    <color name="blue">#2146D0</color>
+    <color name="blue_pale">#E6EBFF</color>
+    <color name="grey_text">#585B63</color>
+    <color name="grey_outline">#8A8D95</color>
+    <color name="grey_line">#DDDEE2</color>
+    <color name="grey_key">#F1F2F4</color>
+    <color name="grey_key_strong">#DFE1E6</color>
+    <color name="error">#B3261E</color>
+    <!-- Colours used by experiment 5 -->
+    <color name="sample_red">#C4281C</color>
+    <color name="sample_green">#1B7A3D</color>
+    <color name="sample_purple">#7A2E9E</color>
+</resources>

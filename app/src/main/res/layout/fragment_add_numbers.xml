@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:ignore="UnusedNamespace">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingVertical="28dp">
+
+        <TextView
+            style="@style/Text.FieldLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:labelFor="@+id/first"
+            android:text="@string/first_number" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/first_layout"
+            style="@style/Widget.Lab.TextField">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/first"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:imeOptions="actionNext"
+                android:inputType="numberDecimal|numberSigned"
+                android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            style="@style/Text.FieldLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:labelFor="@+id/second"
+            android:text="@string/second_number" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/second_layout"
+            style="@style/Widget.Lab.TextField">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/second"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:imeOptions="actionDone"
+                android:inputType="numberDecimal|numberSigned"
+                android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/add"
+            style="@style/Widget.Lab.Button"
+            android:layout_marginTop="20dp"
+            android:text="@string/add" />
+
+        <LinearLayout
+            style="@style/Widget.Lab.Panel"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                style="@style/Text.Label"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/result" />
+
+            <TextView
+                android:id="@+id/result"
+                style="@style/Text.Subheading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:accessibilityLiveRegion="polite"
+                android:freezesText="true"
+                android:textSize="48sp"
+                android:text="@string/no_result" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
